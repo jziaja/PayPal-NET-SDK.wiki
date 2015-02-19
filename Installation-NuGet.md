@@ -6,7 +6,7 @@ There are two ways to install the SDK using NuGet.  The first is using the NuGet
 
 ## NuGet Package Manager Console
 
-Use the following command to install the SDK using the NuGet Package Manager console:
+Run the following command in the NuGet Package Manager console to install the SDK and all its dependencies:
 
 ````
 PM> Install-Package PayPal
