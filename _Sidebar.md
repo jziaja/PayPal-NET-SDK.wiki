@@ -1,6 +1,7 @@
 **Getting Started**
 
 * [[Home]]
+* [[Quick Start]]
 * [[Install the SDK|Installation]]
   * [[NuGet|Installation-NuGet]]
   * [[Direct Download|Installation-Direct-Download]]
