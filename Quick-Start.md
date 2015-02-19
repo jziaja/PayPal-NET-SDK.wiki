@@ -45,7 +45,9 @@ var apiContext = new APIContext(accessToken);
 # 4. Make Your First Call
 
 ````csharp
-var payment = Payment.Get(apiContext, "PAY-0XL713371A312273YKE2GCNI");
+var payment = Payment.Create(apiContext, new Payment
+  {
+  });
 ````
 
 # 5. Profit...
