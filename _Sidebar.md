@@ -4,3 +4,4 @@
 * [[Installation]]
   * [[NuGet|Installation-NuGet]]
   * [[Direct Download|Installation-Direct-Download]]
+* [[Breaking Changes]]
