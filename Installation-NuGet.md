@@ -18,9 +18,9 @@ To install the SDK using the NuGet Visual Studio extension, do the following:
 
 1.  In the **Solution Explorer**, right-click your project and click **Manage NuGet Packages...**
 
-  [[/images/installation-nuget-manage-packages.jpg]]
+  [[/images/installation-nuget-manage-packages.png]]
 
 2. In the search box, type "PayPal" and hit <kbd>Enter</kbd>
 3. After the search completes, find the listing for **PayPal .NET SDK** and click **Install**
 
-  [[/images/installation-nuget-install.jpg]]
+  [[/images/installation-nuget-install.png]]
