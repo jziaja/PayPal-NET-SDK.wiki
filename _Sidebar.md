@@ -13,4 +13,4 @@
 
 **Links**
 
-* [API Reference](https://developer.paypal.com/docs/api/)
+* [REST API Reference](https://developer.paypal.com/docs/api/)
