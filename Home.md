@@ -5,9 +5,11 @@ The PayPal .NET SDK makes it easy to add PayPal support to your .NET web applica
 
 > **NOTE: Before using this SDK, please be aware of the [existing issues and currently unavailable or upcoming features](https://github.com/paypal/PayPal-Python-SDK/wiki/Existing-Issues-and-Unavailable%5CUpcoming-features) for the PayPal REST APIs.**
 
-## First Step
+## Getting Started
 
 - [[ Install the SDK | Installation ]]
+- [[ Configure the SDK | Configuration ]]
+- [[ Make Your First Call ]]
 
 ## Latest Updates
 
