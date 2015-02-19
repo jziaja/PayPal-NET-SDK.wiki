@@ -17,7 +17,7 @@ Checkout the [Releases](https://github.com/paypal/PayPal-NET-SDK/releases) page 
 
 ## Quick Links
 
-- [PayPal Developer Documentation](https://developer.paypal.com/docs/api/)
+- [PayPal REST API Reference](https://developer.paypal.com/docs/api/)
 
 ## SDK Status
 [![Build Status](https://ci.appveyor.com/api/projects/status/github/paypal/paypal-net-sdk?svg=true)](https://ci.appveyor.com/project/paypal/paypal-net-sdk)
