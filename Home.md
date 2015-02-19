@@ -13,7 +13,11 @@ The PayPal .NET SDK makes it easy to add PayPal support to your .NET web applica
 
 ## Latest Updates
 
+Checkout the [Releases](https://github.com/paypal/PayPal-NET-SDK/releases) page to get a listing of all the recent PayPal .NET SDK releases.
+
 ## Quick Links
+
+- [PayPal Developer Documentation](https://developer.paypal.com/docs/api/)
 
 ## SDK Status
 [![Build Status](https://ci.appveyor.com/api/projects/status/github/paypal/paypal-net-sdk?svg=true)](https://ci.appveyor.com/project/paypal/paypal-net-sdk)
