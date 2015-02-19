@@ -13,4 +13,4 @@
 
 **Links**
 
-* [PayPal Developer Documentation](https://developer.paypal.com/docs/api/)
+* [API Reference](https://developer.paypal.com/docs/api/)
