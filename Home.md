@@ -7,7 +7,7 @@ The PayPal .NET SDK makes it easy to add PayPal support to your .NET web applica
 
 ## First Step
 
-- [[ Installing the SDK | Installation ]]
+- [[ Install the SDK | Installation ]]
 
 ## Latest Updates
 
