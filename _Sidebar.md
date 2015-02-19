@@ -13,4 +13,5 @@
 
 **Links**
 
+* [Report Issues](https://github.com/paypal/PayPal-NET-SDK/issues)
 * [REST API Reference](https://developer.paypal.com/docs/api/)
