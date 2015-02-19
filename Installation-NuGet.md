@@ -1,4 +1,4 @@
-Using NuGet is the recommended way to install the PayPal .NET SDK. NuGet automatically downloads any dependencies needed by the SDK. 
+Using [NuGet](http://www.nuget.org/) is the recommended way to install the PayPal .NET SDK. NuGet automatically downloads any dependencies needed by the SDK. 
 
 > To install NuGet, please refer to the [NuGet installation documentatation](http://docs.nuget.org/consume/installing-nuget).
 
