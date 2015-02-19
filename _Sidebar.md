@@ -1,4 +1,4 @@
-# Getting Started
+### Getting Started
 
 * [[Home]]
 * [[Install the SDK|Installation]]
@@ -6,11 +6,11 @@
   * [[Direct Download|Installation-Direct-Download]]
 * [[Breaking Changes]]
 
-# Using the PayPal .NET SDK
+### Using the PayPal .NET SDK
 
 * [[Configure the SDK|Configuration]]
 * [[Make Your First Call]]
 
-# Links
+### Links
 
 * [PayPal Developer Documentation](https://developer.paypal.com/docs/api/)
