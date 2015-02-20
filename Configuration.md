@@ -74,3 +74,7 @@ In order to enable logging with the SDK, add the following configuration informa
   </appSettings>
 </configuration>
 ````
+
+## Next
+
+[[Make Your First Call]]
