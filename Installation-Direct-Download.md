@@ -4,3 +4,7 @@ If you do not want to [[install the SDK using NuGet|Installation NuGet]], you ca
 2. Click the appropriate link to download a ZIP file containing the SDK files:
 
   [[/images/installation-direct.png]]
+
+## Next
+
+[[Configure the SDK|Configuration]]
