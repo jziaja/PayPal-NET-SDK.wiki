@@ -37,7 +37,7 @@ The following table defines the currently supported settings that can be specifi
 
 ## Log4net Config Settings (Optional)
 
-The SDK comes with built-in support for logging using [log4net](http://logging.apache.org/log4net/) if you choose include it as a reference in your application.
+The SDK comes with built-in support for logging using [log4net](http://logging.apache.org/log4net/) if you choose to include it as a reference in your application.
 
 In order to enable logging with the SDK, add the following configuration information to your config file along with the PayPal config information in the previous section:
 
