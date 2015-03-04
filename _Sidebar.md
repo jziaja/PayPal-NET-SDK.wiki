@@ -12,6 +12,10 @@
 * [[Configure the SDK|Configuration]]
 * [[Make Your First Call]]
 
+**Extras**
+
+* [[Contributing to the SDK]]
+
 **Links**
 
 * [Report Issues](https://github.com/paypal/PayPal-NET-SDK/issues)
