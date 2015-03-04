@@ -14,6 +14,7 @@
 
 **Extras**
 
+* [[FAQ]]
 * [[Contributing to the SDK]]
 
 **Links**
