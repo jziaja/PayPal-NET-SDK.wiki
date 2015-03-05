@@ -1,5 +1,8 @@
 The following are a list of frequently asked questions regarding the PayPal .NET SDK.
 
+* [How do I target the live or sandbox PayPal services?](#How do I target the live or sandbox PayPal services?)
+* [I created a PayPal payment. What do I do now?](#I created a PayPal payment. What do I do now?)
+
 ## How do I target the live or sandbox PayPal services?
 
 In order to target the live or sandbox PayPal services, you will need to change the following information in your project's **web.config** or **app.config** file:
