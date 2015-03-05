@@ -23,4 +23,4 @@ The [https://developer.paypal.com/ PayPal Developer] site has a great overview o
 
 == How do I lookup the details of a transaction using a transaction ID from my account dashboard? ==
 
-''Coming Soon!''
+<blockquote>Originally asked on GitHub in [https://github.com/paypal/PayPal-NET-SDK/issues/70#issuecomment-71593754 Issue #70].</blockquote>
