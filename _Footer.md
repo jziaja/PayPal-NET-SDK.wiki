@@ -1,1 +1,1 @@
-[[Home]] | [[Installation]] | [[Make Your First Call]] | [Report Issues](https://github.com/paypal/PayPal-NET-SDK/issues)
+[[Home]] | [[Installation]] | [[Make Your First Call]] | [[Samples]] | [Report Issues](https://github.com/paypal/PayPal-NET-SDK/issues)
