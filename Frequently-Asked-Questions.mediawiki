@@ -21,6 +21,6 @@ The [https://developer.paypal.com/ PayPal Developer] site has a great overview o
 # '''Approve''' the payment by redirecting the buyer to PayPal via the created payment's <code>approval_url</code> link.
 # '''Execute''' the payment after the user has provided their consent.
 
-== How do I lookup the details of a transaction using a transaction ID from my account dashboard? ==
+== How do I lookup the details of a transaction using a transaction ID? ==
 
 <blockquote>Related question asked on GitHub in [https://github.com/paypal/PayPal-NET-SDK/issues/70#issuecomment-71593754 Issue #70].</blockquote>
