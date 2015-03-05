@@ -20,3 +20,7 @@ The [https://developer.paypal.com/ PayPal Developer] site has a great overview o
 # '''Create''' a payment resource with <code>payment_method</code> set to <code>paypal</code>.
 # '''Approve''' the payment by redirecting the buyer to PayPal via the created payment's <code>approval_url</code> link.
 # '''Execute''' the payment after the user has provided their consent.
+
+== How do I lookup the details of a transaction using a transaction ID from my account dashboard? ==
+
+''Coming Soon!''
