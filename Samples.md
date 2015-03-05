@@ -20,4 +20,4 @@ By default, the solution files are setup to run each of the support .NET version
 
 ## Questions/Concerns
 
-Have any questions or concerns regarding the samples?  Open an issue on GitHub!
+Have any questions or concerns regarding the samples, or have an idea for a sample that's currently missing?  [Open an issue](https://github.com/paypal/PayPal-NET-SDK/issues)!
