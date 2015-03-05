@@ -1,0 +1,22 @@
+The following are a list of frequently asked questions regarding the PayPal .NET SDK.
+
+__TOC__
+
+<blockquote>'''NOTE:''' This page uses '''MediaWiki''' formatting to allow for the table of contents to be auto-generated. Please preserve this formatting when updating this page. Thanks!</blockquote>
+
+== How do I target the live or sandbox PayPal services? ==
+
+In order to target the live or sandbox PayPal services, you will need to change the following information in your project's **web.config** or **app.config** file:
+
+* Change `mode` to `live` or `sandbox`
+* Change `clientId` and `clientSecret` to the corresponding credentials for either live or sandbox
+
+For more information regarding the configuration settings, refer to the table described in the [[Configuration|Configuring the SDK]] page.
+
+== I created a PayPal payment. What do I do now? ==
+
+The [https://developer.paypal.com/ PayPal Developer] site has a great overview of the [https://developer.paypal.com/docs/integration/web/accept-paypal-payment/ payment flow for PayPal payments].  It essentially boils down to the following steps:
+
+# '''Create''' a payment resource with `payment_method` set to `paypal`.
+# '''Approve''' the payment by redirecting the buyer to PayPal via the created payment's `approval_url` link.
+# '''Execute''' the payment after the user has provided their consent.
