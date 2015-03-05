@@ -11,6 +11,7 @@
 
 * [[Configure the SDK|Configuration]]
 * [[Make Your First Call]]
+* [[Samples]]
 
 **Extras**
 
